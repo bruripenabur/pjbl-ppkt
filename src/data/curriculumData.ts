@@ -19,7 +19,7 @@ export const GROUPS_DATA: GroupInfo[] = [
     name: 'Kelompok 1: Aspek Hukum & Kedaulatan',
     focus: 'Analisis regulasi (Perpres 78/2005, Kepres 6/2017) & diplomasi UNGEGN',
     targetChapters: 'Bab 1 & Bab 2',
-    members: ['Jasmine Anindita Putri (Ketua)', 'Enjeli Tehusijarana', 'Marli Delya Lerebulan', 'Chika Rizkya Putri Tampalar', ' Stiven Setitit '],
+    members: ['Nila Lestaluhu (Ketua)', 'Enjeli Tehusijarana', 'Marli Delya Lerebulan', 'Chika Rizkya Putri Tampalar', ' Stiven Setitit '],
     description: 'Menganalisis kriteria wilayah ≤ 2.000 km², titik dasar garis pangkal laut, penetapan 111 PPKT, serta studi kasus effective occupation Sipadan, Ligitan, Yako, dan Kambing.'
   },
   {
@@ -28,7 +28,7 @@ export const GROUPS_DATA: GroupInfo[] = [
     name: 'Kelompok 2: Demografi & Sebaran Wilayah',
     focus: 'Analisis statistik 111 PPKT di 22 provinsi & tipologi kependudukan',
     targetChapters: 'Bab 3',
-    members: ['Rian Hidayat (Ketua)', 'Fitri Anjani', 'Yoga Pratama', 'Putri Amelia'],
+    members: ['Fulman U Rumakat (Ketua)', 'Fitri Anjani', 'Yoga Pratama', 'Putri Amelia'],
     description: 'Membedah sebaran PPKT (Kepri 22, Maluku 19, Sulut 12, Papua 9, Aceh/NTT 7 pulau) serta perbandingan 42 PPKT berpenduduk vs 69 PPKT tidak berpenduduk.'
   },
   {
